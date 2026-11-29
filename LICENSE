@@ -1,0 +1,83 @@
+The Literature Oracle Licence (available on request, not for profit, free to use with
+acknowledgement)
+Version 1.1, November 2026
+
+Copyright (c) 2026 Adriano Nicola Pilagatti. All rights reserved except as
+granted below.
+
+Purpose. The Software is shared to spread knowledge and to help research and
+teaching. It is not made for profit and it is provided free of charge.
+
+"Software" means The Literature Oracle: its source code, configuration templates,
+documentation and any copy or modified version of them.
+"Author" means Adriano Nicola Pilagatti
+(ORCID: https://orcid.org/0000-0003-3708-6840).
+"You" means the person or organisation that received the Software from the
+Author.
+
+1. How to get the Software
+
+The Software is not published. A copy is provided only by the Author, after a
+request sent to the Author. Nobody else is allowed to give out the Software.
+
+2. What You may do
+
+If You received the Software from the Author, You may, free of charge:
+
+  a. use it for research, teaching, study and the sharing of knowledge, with
+     no aim of profit;
+  b. study the source code;
+  c. modify it for Your own use, or for the use of Your research group or
+     organisation.
+
+3. Conditions
+
+  a. Acknowledgement. Every work that uses the Software or its results
+     (article, thesis, report, presentation, dataset, software) must name the
+     Software and the Author in the acknowledgements. Suggested text:
+
+       "The literature search was carried out with The Literature Oracle, a tool developed
+       by Adriano Nicola Pilagatti, whom the authors thank."
+
+  b. Not for profit. You may not sell the Software, ask money for access to
+     it, or use it as part of a paid product or service. Any commercial use
+     needs the written permission of the Author.
+
+  c. No redistribution. You may not publish the Software, pass it to third
+     parties, or put it in a public repository, in original or modified form,
+     without the written permission of the Author. People who want a copy
+     must ask the Author.
+
+  d. Notices. You must keep this licence and the copyright notice in every
+     copy and in every modified version.
+
+  e. Modified versions. A modified version must say clearly that it was
+     changed and is not the original Literature Oracle.
+
+4. What is not included
+
+This licence does not transfer ownership of the Software. It does not give
+rights on the name "The Literature Oracle" beyond what is needed for the acknowledgement.
+The Software talks to external services (for example Scopus, PubMed, OpenAlex,
+Semantic Scholar, Europe PMC, arXiv, Crossref, SCImago, Unpaywall, Anthropic,
+Ollama). Their terms of use and their access keys are Your responsibility.
+
+5. No warranty
+
+The Software is provided "as is", without warranty of any kind, express or
+implied, including the warranties of merchantability, fitness for a particular
+purpose and non infringement. The Author is not liable for any claim, damage
+or other liability that comes from the Software or from its use. You are
+responsible for checking the results before using them.
+
+6. End of the licence
+
+The licence ends automatically if You do not respect its conditions. In that
+case You must stop using the Software and delete every copy.
+
+7. Contact
+
+Requests for a copy, for permission to redistribute, for commercial use, or
+for other terms:
+Adriano Nicola Pilagatti, adriano.pilagatti@polito.it
+ORCID: https://orcid.org/0000-0003-3708-6840
